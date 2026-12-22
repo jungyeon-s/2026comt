@@ -1,8 +1,8 @@
 num = int(input("참석자의 수를 입력하세요: "))
 
 print(f"치킨의 수 : {num}")
-print(f"맥주의  : {num * 2}")
-print(f"케익의 : {num * 4}")
+print(f"맥주의 수 : {num * 2}")
+print(f"케익의 수 : {num * 4}")
 
 
 
