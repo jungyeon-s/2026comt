@@ -1,0 +1,128 @@
+import turtle
+t = turtle.Turtle()
+t.shape('turtle')
+t.speed(10)
+
+
+def set_right():
+    t.setheading(0)
+
+#지정된 지름 원 그리기
+def draw_circle(n, color):
+    t.fillcolor(color)
+    t.begin_fill()
+    t.circle(n)
+    t.end_fill()
+    set_right()
+
+# 가로 세로 지정 직사각형 그리기
+def square(width,height,color):
+    t.fillcolor(color)
+    t.begin_fill()
+    t.forward(width)
+    t.left(90)
+    t.forward(height)
+    t.left(90)
+    t.forward(width)
+    t.left(90)
+    t.forward(height)
+    t.end_fill()
+    set_right()
+
+# 밑변 지정 정삼각형 그리기
+def triangle(width, height, color):
+    x = t.xcor()
+    y = t.ycor()
+
+    t.fillcolor(color)
+    t.begin_fill()
+    t.goto(x + width, y)
+    t.goto(x + width / 2, y + height)
+    t.goto(x, y)
+    t.end_fill()
+    set_right()
+
+
+#이동하기
+def move(x,y):
+    t.penup()
+    t.goto(x,y)
+    t.pendown()
+    set_right()
+
+
+#시작
+
+# 도로
+move(-350, -300)
+square(700, 100, "gray")
+
+# 도로 안 자동차 1
+move(-280, -275)
+square(120, 30, "red")
+
+move(-255, -245)
+square(65, 25, "red")
+
+move(-255, -287)
+draw_circle(12, "black")
+
+move(-185, -287)
+draw_circle(12, "black")
+
+# 도로 안 자동차 2
+move(100, -275)
+square(120, 30, "blue")
+
+move(125, -245)
+square(65, 25, "blue")
+
+move(125, -287)
+draw_circle(12, "black")
+
+move(195, -287)
+draw_circle(12, "black")
+
+
+# 첫 번째 집
+move(-285, -195)
+square(60, 80, "yellow")
+
+move(-295, -115)
+triangle(80, 80, "red")
+
+# 두 번째 집
+move(-205, -195)
+square(60, 80, "pink")
+
+move(-215, -115)
+triangle(80, 80, "purple")
+
+# 세 번째 집
+move(-125, -195)
+square(60, 80, "orange")
+
+move(-135, -115)
+triangle(80, 80, "brown")
+
+# 나무 1
+move(-25, -195)
+square(60, 40, "brown")
+
+move(-45, -155)
+triangle(100, 80, "green")
+
+move(-35, -105)
+triangle(80, 80, "green")
+
+#빌딩 1
+move(65, -195)
+square(60,150,"yellow")
+
+#빌딩 2
+move(140, -195)
+square(60,300,"gray")
+
+#빌딩 3
+move(230, -195)
+square(60,350,"blue")
