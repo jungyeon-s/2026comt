@@ -1,6 +1,8 @@
 num = 1
+total = 0
 
-while num < 100:
-    num = num + 1
+while total < 100:
+    total += num
+    num += 1
 
-print(num)
+print(total)
