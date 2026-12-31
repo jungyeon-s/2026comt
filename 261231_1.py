@@ -1,6 +1,6 @@
 def submit_assignment(on_time, late_min, has_comment, penalty):
     grade = 100
-    
+
     if on_time == False:
         grade -= 10
         
